@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "helmet": "9.0.0",
-    "helmet-csp": "4.1.0"
+    "helmet-csp": "5.0.0"
   },
   "engines": {
     "node": ">=22.0.0"
