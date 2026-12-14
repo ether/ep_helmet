@@ -13,8 +13,8 @@ importers:
   .:
     dependencies:
       helmet:
-        specifier: 8.3.0
-        version: 8.3.0
+        specifier: 9.0.0
+        version: 9.0.0
       helmet-csp:
         specifier: 4.1.0
         version: 4.1.0
@@ -751,9 +751,9 @@ packages:
     resolution: {integrity: sha512-31Qmv91fMV+M4qJjWsgAyOtVx/h39pmLgRRS6ntmGfiNgI7MhNxUPr6lcSv8M88gTrgA31gQU4ZGT5eVQngjtw==}
     engines: {node: '>=18.0.0'}
 
-  helmet@8.3.0:
-    resolution: {integrity: sha512-Qgpiaws3Sm30Av8Eah6sjMCZZwjlBu+E68rhpCWBshY1lb09HtLwj5GviX0OyQIn+ulUS0iX0AxN5n3tLZzz1w==}
-    engines: {node: '>=18.0.0'}
+  helmet@9.0.0:
+    resolution: {integrity: sha512-qUB7OsI+3U0xCSYLJZE10TwIwG+I87WtJYUhSc/A/uEiWMYW8y425Ey8OODnZXm+P8WCr8qdtWEMHnH2D/bgfg==}
+    engines: {node: '>=22.0.0'}
 
   ignore@5.3.2:
     resolution: {integrity: sha512-hsBTNUqQTDwkWtcdYI2i06Y/nUBEsNEDJKjWdigLvegy8kDuJAS8uRlpkkcQpyEXL0Z/pjDy5HBmMjRCJ2gq+g==}
@@ -2103,7 +2103,7 @@ snapshots:
 
   helmet-csp@4.1.0: {}
 
-  helmet@8.3.0: {}
+  helmet@9.0.0: {}
 
   ignore@5.3.2: {}
 
